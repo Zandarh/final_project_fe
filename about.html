@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>About Us | Bright Future Tech Academy</title>
+    <!-- Bootstrap 5 CSS + Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <!-- Shared CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- PRELOADER (same as index) -->
+<div id="preloader">
+    <div class="spinner-wrapper">
+        <div class="spinner-border text-primary" role="status">
+            <span class="visually-hidden">Loading...</span>
+        </div>
+        <p class="mt-3 fw-semibold">Shaping bright futures...</p>
+    </div>
+</div>
+
+<!-- ================= OFF CANVAS NAV (MOBILE) ================= -->
+<div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNav" aria-labelledby="offcanvasNavLabel">
+    <div class="offcanvas-header border-bottom">
+        <h5 class="offcanvas-title fw-bold" id="offcanvasNavLabel">Bright Future</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+            <li class="nav-item"><a class="nav-link fw-semibold" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link fw-semibold active" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link fw-semibold" href="blog.html">Blog</a></li>
+            <li class="nav-item"><a class="nav-link fw-semibold" href="courses.html">Courses</a></li>
+            <li class="nav-item"><a class="nav-link fw-semibold" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="mt-4 pt-2">
+            <div class="d-flex gap-3">
+                <a href="#" class="text-dark"><i class="bi bi-facebook fs-5"></i></a>
+                <a href="#" class="text-dark"><i class="bi bi-twitter-x fs-5"></i></a>
+                <a href="#" class="text-dark"><i class="bi bi-instagram fs-5"></i></a>
+                <a href="#" class="text-dark"><i class="bi bi-linkedin fs-5"></i></a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ================= MAIN NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg fixed-top py-3 shadow-sm">
+    <div class="container">
+        <a class="navbar-brand fw-bold fs-4" href="index.html">Bright Future Tech</a>
+        <div class="collapse navbar-collapse" id="navbarMain">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-3">
+                <li class="nav-item"><a class="nav-link fw-semibold" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link fw-semibold active" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link fw-semibold" href="blog.html">Blog</a></li>
+                <li class="nav-item"><a class="nav-link fw-semibold" href="courses.html">Courses</a></li>
+                <li class="nav-item"><a class="nav-link fw-semibold" href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <button class="btn d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNav" aria-controls="offcanvasNav">
+            <i class="bi bi-list fs-1"></i>
+        </button>
+    </div>
+</nav>
+
+<main>
+    <!-- HERO SECTION (About specific) -->
+    <section class="hero-section d-flex align-items-center" style="min-height: 60vh;">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-lg-8 mx-auto">
+                    <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 rounded-pill mb-3">Our story</span>
+                    <h1 class="display-3 fw-bold">Empowering the next <span class="gradient-text">generation of tech talent</span></h1>
+                    <p class="lead text-secondary mt-3">Founded in 2020 with a mission to make quality tech education accessible, hands‑on, and career‑focused.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MISSION & VISION SECTION -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-md-6">
+                    <div class="card h-100 border-0 shadow-sm p-4">
+                        <i class="bi bi-rocket-takeoff fs-1 text-primary mb-3"></i>
+                        <h3 class="fw-bold">Our Mission</h3>
+                        <p class="text-muted fs-5">To bridge the skills gap by providing project‑based, mentor‑led coding programs that turn beginners into job‑ready developers.</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card h-100 border-0 shadow-sm p-4">
+                        <i class="bi bi-eye fs-1 text-primary mb-3"></i>
+                        <h3 class="fw-bold">Our Vision</h3>
+                        <p class="text-muted fs-5">A world where anyone with passion and determination can build a successful career in technology, regardless of background.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- OUR VALUES / WHY CHOOSE US (rows & columns) -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold">What makes us <span class="gradient-text">different</span></h2>
+                <p class="fs-5 text-muted w-75 mx-auto">We focus on real outcomes, not just certificates.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="text-center p-3">
+                        <i class="bi bi-people fs-1 text-primary"></i>
+                        <h4 class="fw-bold mt-3">Mentorship First</h4>
+                        <p>1-on-1 guidance from industry experts who still code daily.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="text-center p-3">
+                        <i class="bi bi-briefcase fs-1 text-primary"></i>
+                        <h4 class="fw-bold mt-3">Career Ready</h4>
+                        <p>Portfolio projects, interview prep, and job placement support.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="text-center p-3">
+                        <i class="bi bi-arrow-repeat fs-1 text-primary"></i>
+                        <h4 class="fw-bold mt-3">Lifetime Access</h4>
+                        <p>All course materials, updates, and community forever.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TEAM SECTION (lazy load images) -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="badge bg-secondary bg-opacity-10 text-secondary px-3 py-2 rounded-pill">instructors</span>
+                <h2 class="display-5 fw-bold mt-2">Meet our <span class="gradient-text">core team</span></h2>
+                <p class="fs-5 text-muted">Passionate educators and engineers building the next wave of tech talent.</p>
+            </div>
+            <div class="row g-4">
+                <!-- Team member 1 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card border-0 shadow-sm text-center h-100">
+                        <img src="https://placehold.co/400x400/0a58ca/white?text=Dr.+Sarah" class="card-img-top rounded-circle mx-auto mt-4" style="width: 150px; height: 150px; object-fit: cover;" alt="CEO" loading="lazy">
+                        <div class="card-body">
+                            <h5 class="fw-bold">Dr. Sarah Johnson</h5>
+                            <p class="text-muted">Founder & CEO</p>
+                            <p class="small">Ex-Google engineer, 10+ years in edtech.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Team member 2 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card border-0 shadow-sm text-center h-100">
+                        <img src="https://placehold.co/400x400/6f42c1/white?text=Mark" class="card-img-top rounded-circle mx-auto mt-4" style="width: 150px; height: 150px; object-fit: cover;" alt="CTO" loading="lazy">
+                        <div class="card-body">
+                            <h5 class="fw-bold">Mark Chen</h5>
+                            <p class="text-muted">Lead Instructor, Web Dev</p>
+                            <p class="small">Full-stack specialist, React core contributor.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Team member 3 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card border-0 shadow-sm text-center h-100">
+                        <img src="https://placehold.co/400x400/198754/white?text=Jessica" class="card-img-top rounded-circle mx-auto mt-4" style="width: 150px; height: 150px; object-fit: cover;" alt="Career Coach" loading="lazy">
+                        <div class="card-body">
+                            <h5 class="fw-bold">Jessica Okonkwo</h5>
+                            <p class="text-muted">Career Success Coach</p>
+                            <p class="small">Helped 500+ students land tech roles.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Team member 4 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="card border-0 shadow-sm text-center h-100">
+                        <img src="https://placehold.co/400x400/d63369/white?text=Alex" class="card-img-top rounded-circle mx-auto mt-4" style="width: 150px; height: 150px; object-fit: cover;" alt="Mentor" loading="lazy">
+                        <div class="card-body">
+                            <h5 class="fw-bold">Alex Rivera</h5>
+                            <p class="text-muted">Senior Mentor, Data Science</p>
+                            <p class="small">ML engineer turned educator.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS SECTION (counters optional) -->
+    <section class="py-5 bg-primary bg-opacity-10">
+        <div class="container text-center">
+            <div class="row g-4">
+                <div class="col-md-3 col-6">
+                    <h2 class="display-4 fw-bold text-primary">2k+</h2>
+                    <p class="fw-semibold">Graduates</p>
+                </div>
+                <div class="col-md-3 col-6">
+                    <h2 class="display-4 fw-bold text-primary">30+</h2>
+                    <p class="fw-semibold">Expert mentors</p>
+                </div>
+                <div class="col-md-3 col-6">
+                    <h2 class="display-4 fw-bold text-primary">98%</h2>
+                    <p class="fw-semibold">Job placement rate</p>
+                </div>
+                <div class="col-md-3 col-6">
+                    <h2 class="display-4 fw-bold text-primary">15+</h2>
+                    <p class="fw-semibold">Industry partners</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CALL TO ACTION (similar to newsletter but smaller) -->
+    <section class="py-5">
+        <div class="container">
+            <div class="card bg-gradient-primary text-white border-0 shadow-lg text-center p-5" style="background: linear-gradient(135deg, #0a58ca, #6f42c1);">
+                <h3 class="fw-bold">Ready to start your journey?</h3>
+                <p class="lead opacity-90">Join thousands of students who transformed their careers with us.</p>
+                <div class="mt-3">
+                    <a href="courses.html" class="btn btn-light btn-lg text-primary fw-semibold px-4">Explore Courses <i class="bi bi-arrow-right"></i></a>
+                    <a href="contact.html" class="btn btn-outline-light btn-lg ms-2 px-4">Contact us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- FOOTER (identical to index) -->
+<footer class="bg-dark text-white pt-5 pb-4">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-5">
+                <h4 class="fw-bold">Bright Future Tech Academy</h4>
+                <p class="text-white-50">Empowering the next generation of developers with real-world skills, mentorship, and innovation.</p>
+                <div class="d-flex gap-3 mt-3">
+                    <a href="#" class="text-white-50"><i class="bi bi-twitter-x fs-5"></i></a>
+                    <a href="#" class="text-white-50"><i class="bi bi-instagram fs-5"></i></a>
+                    <a href="#" class="text-white-50"><i class="bi bi-github fs-5"></i></a>
+                </div>
+            </div>
+            <div class="col-md-2">
+                <h5>Quick links</h5>
+                <ul class="list-unstyled">
+                    <li><a href="index.html" class="text-white-50 text-decoration-none">Home</a></li>
+                    <li><a href="about.html" class="text-white-50 text-decoration-none">About</a></li>
+                    <li><a href="courses.html" class="text-white-50 text-decoration-none">Courses</a></li>
+                    <li><a href="blog.html" class="text-white-50 text-decoration-none">Blog</a></li>
+                </ul>
+            </div>
+            <div class="col-md-3">
+                <h5>Resources</h5>
+                <ul class="list-unstyled">
+                    <li><a href="#" class="text-white-50 text-decoration-none">Student Hub</a></li>
+                    <li><a href="#" class="text-white-50 text-decoration-none">Scholarships</a></li>
+                    <li><a href="#" class="text-white-50 text-decoration-none">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="col-md-2">
+                <h5>Legal</h5>
+                <ul class="list-unstyled">
+                    <li><a href="#" class="text-white-50 text-decoration-none">Privacy</a></li>
+                    <li><a href="#" class="text-white-50 text-decoration-none">Terms</a></li>
+                </ul>
+            </div>
+        </div>
+        <hr class="opacity-25">
+        <div class="text-center text-white-50 small">© 2026 Bright Future Tech Academy — Shaping tomorrow's innovators.</div>
+    </div>
+</footer>
+
+<!-- Bootstrap JS + shared script -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/script.js"></script>
+</body>
+</html>

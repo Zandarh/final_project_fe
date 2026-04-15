@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Courses | Bright Future Tech Academy</title>
+    <!-- Bootstrap 5 CSS + Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Shared CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div id="preloader">
+    <div class="spinner-wrapper">
+        <div class="spinner-border text-primary" role="status">
+            <span class="visually-hidden">Loading...</span>
+        </div>
+        <p class="mt-3 fw-semibold">Loading courses...</p>
+    </div>
+</div>
+
+<!-- OFF CANVAS NAV (MOBILE) -->
+<div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNav" aria-labelledby="offcanvasNavLabel">
+    <div class="offcanvas-header border-bottom">
+        <h5 class="offcanvas-title fw-bold" id="offcanvasNavLabel">Bright Future</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+            <li class="nav-item"><a class="nav-link fw-semibold" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link fw-semibold" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link fw-semibold" href="blog.html">Blog</a></li>
+            <li class="nav-item"><a class="nav-link fw-semibold active" href="courses.html">Courses</a></li>
+            <li class="nav-item"><a class="nav-link fw-semibold" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="mt-4 pt-2">
+            <div class="d-flex gap-3">
+                <a href="#" class="text-dark"><i class="bi bi-facebook fs-5"></i></a>
+                <a href="#" class="text-dark"><i class="bi bi-twitter-x fs-5"></i></a>
+                <a href="#" class="text-dark"><i class="bi bi-instagram fs-5"></i></a>
+                <a href="#" class="text-dark"><i class="bi bi-linkedin fs-5"></i></a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- MAIN NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top py-3 shadow-sm">
+    <div class="container">
+        <a class="navbar-brand fw-bold fs-4" href="index.html">Bright Future Tech</a>
+        <div class="collapse navbar-collapse" id="navbarMain">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-3">
+                <li class="nav-item"><a class="nav-link fw-semibold" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link fw-semibold" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link fw-semibold" href="blog.html">Blog</a></li>
+                <li class="nav-item"><a class="nav-link fw-semibold active" href="courses.html">Courses</a></li>
+                <li class="nav-item"><a class="nav-link fw-semibold" href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <button class="btn d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNav">
+            <i class="bi bi-list fs-1"></i>
+        </button>
+    </div>
+</nav>
+
+<main>
+    <!-- HERO SECTION (courses) -->
+    <section class="hero-section d-flex align-items-center" style="min-height: 50vh;">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-lg-8 mx-auto">
+                    <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 rounded-pill mb-3">explore programs</span>
+                    <h1 class="display-3 fw-bold">Our <span class="gradient-text">Courses</span></h1>
+                    <p class="lead text-secondary mt-3">From beginner to pro – build real‑world skills with hands‑on projects and mentorship.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COURSES GRID (9 courses) -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Course 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card course-card h-100 border-0 shadow-sm">
+                        <img src="https://placehold.co/400x220/0a58ca/white?text=HTML+CSS" class="card-img-top" alt="HTML & CSS" loading="lazy">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge bg-primary">Beginner</span>
+                                <span><i class="bi bi-clock"></i> 6 weeks</span>
+                            </div>
+                            <h5 class="card-title fw-bold">Web Foundation: HTML & CSS</h5>
+                            <p class="card-text text-muted">Master semantic HTML5, Flexbox, Grid, and responsive design. Build 3 live websites.</p>
+                            <a href="#" class="btn btn-outline-primary w-100 mt-2">View details →</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Course 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card course-card h-100 border-0 shadow-sm">
+                        <img src="https://placehold.co/400x220/198754/white?text=JavaScript" class="card-img-top" alt="JavaScript" loading="lazy">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge bg-warning text-dark">Intermediate</span>
+                                <span><i class="bi bi-clock"></i> 8 weeks</span>
+                            </div>
+                            <h5 class="card-title fw-bold">JavaScript Mastery</h5>
+                            <p class="card-text text-muted">ES6+, DOM manipulation, async JS, APIs. Build interactive apps and games.</p>
+                            <a href="#" class="btn btn-outline-primary w-100 mt-2">View details →</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Course 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card course-card h-100 border-0 shadow-sm">
+                        <img src="https://placehold.co/400x220/6f42c1/white?text=React" class="card-img-top" alt="React" loading="lazy">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge bg-danger">Advanced</span>
+                                <span><i class="bi bi-clock"></i> 10 weeks</span>
+                            </div>
+                            <h5 class="card-title fw-bold">React & Frontend Ecosystem</h5>
+                            <p class="card-text text-muted">Components, hooks, state management, Next.js intro. Build a full‑stack portfolio.</p>
+                            <a href="#" class="btn btn-outline-primary w-100 mt-2">View details →</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Course 4 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card course-card h-100 border-0 shadow-sm">
+                        <img src="https://placehold.co/400x220/0dcaf0/white?text=Python" class="card-img-top" alt="Python" loading="lazy">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge bg-primary">Beginner</span>
+                                <span><i class="bi bi-clock"></i> 8 weeks</span>
+                            </div>
+                            <h5 class="card-title fw-bold">Python Programming</h5>
+                            <p class="card-text text-muted">Learn Python fundamentals, data structures, and automation. Ideal for beginners.</p>
+                            <a href="#" class="btn btn-outline-primary w-100 mt-2">View details →</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Course 5 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card course-card h-100 border-0 shadow-sm">
+                        <img src="https://placehold.co/400x220/d63369/white?text=Data+Science" class="card-img-top" alt="Data Science" loading="lazy">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge bg-info text-dark">Intermediate</span>
+                                <span><i class="bi bi-clock"></i> 12 weeks</span>
+                            </div>
+                            <h5 class="card-title fw-bold">Data Science with Python</h5>
+                            <p class="card-text text-muted">Pandas, NumPy, Matplotlib, basic ML. Analyze and visualize real datasets.</p>
+                            <a href="#" class="btn btn-outline-primary w-100 mt-2">View details →</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Course 6 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card course-card h-100 border-0 shadow-sm">
+                        <img src="https://placehold.co/400x220/0a58ca/white?text=Git" class="card-img-top" alt="Git & GitHub" loading="lazy">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge bg-primary">Beginner</span>
+                                <span><i class="bi bi-clock"></i> 4 weeks</span>
+                            </div>
+                            <h5 class="card-title fw-bold">Git & GitHub Workflow</h5>
+                            <p class="card-text text-muted">Version control, branching, collaboration, open‑source contribution basics.</p>
+                            <a href="#" class="btn btn-outline-primary w-100 mt-2">View details →</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Course 7 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card course-card h-100 border-0 shadow-sm">
+                        <img src="https://placehold.co/400x220/198754/white?text=UI+UX" class="card-img-top" alt="UI/UX Design" loading="lazy">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge bg-primary">Beginner</span>
+                                <span><i class="bi bi-clock"></i> 6 weeks</span>
+                            </div>
+                            <h5 class="card-title fw-bold">UI/UX Design Principles</h5>
+                            <p class="card-text text-muted">Figma, wireframing, prototyping, user research. Design beautiful interfaces.</p>
+                            <a href="#" class="btn btn-outline-primary w-100 mt-2">View details →</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Course 8 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card course-card h-100 border-0 shadow-sm">
+                        <img src="https://placehold.co/400x220/6f42c1/white?text=Node.js" class="card-img-top" alt="Node.js" loading="lazy">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge bg-warning text-dark">Intermediate</span>
+                                <span><i class="bi bi-clock"></i> 8 weeks</span>
+                            </div>
+                            <h5 class="card-title fw-bold">Backend with Node.js</h5>
+                            <p class="card-text text-muted">Express, REST APIs, MongoDB, authentication. Build full‑stack apps.</p>
+                            <a href="#" class="btn btn-outline-primary w-100 mt-2">View details →</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Course 9 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card course-card h-100 border-0 shadow-sm">
+                        <img src="https://placehold.co/400x220/0dcaf0/white?text=Capstone" class="card-img-top" alt="Capstone Project" loading="lazy">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge bg-danger">Advanced</span>
+                                <span><i class="bi bi-clock"></i> 6 weeks</span>
+                            </div>
+                            <h5 class="card-title fw-bold">Capstone Portfolio Project</h5>
+                            <p class="card-text text-muted">Build a complete web app from scratch, get code review and career prep.</p>
+                            <a href="#" class="btn btn-outline-primary w-100 mt-2">View details →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PAGINATION (Bootstrap component) -->
+            <nav aria-label="Course pagination" class="mt-5">
+                <ul class="pagination justify-content-center">
+                    <li class="page-item disabled">
+                        <a class="page-link" href="#" tabindex="-1" aria-disabled="true">Previous</a>
+                    </li>
+                    <li class="page-item active"><a class="page-link" href="#">1</a></li>
+                    <li class="page-item"><a class="page-link" href="#">2</a></li>
+                    <li class="page-item"><a class="page-link" href="#">3</a></li>
+                    <li class="page-item">
+                        <a class="page-link" href="#">Next</a>
+                    </li>
+                </ul>
+                <p class="text-center text-muted small mt-2">Showing 9 of 24+ courses — more coming soon</p>
+            </nav>
+        </div>
+    </section>
+
+    <!-- CALL TO ACTION (enroll) -->
+    <section class="py-5 bg-light">
+        <div class="container text-center">
+            <h2 class="display-6 fw-bold">Ready to start?</h2>
+            <p class="fs-5 text-muted">Join our next cohort and get lifetime access to all materials.</p>
+            <a href="contact.html" class="btn btn-primary btn-lg px-5 mt-2">Enroll Now <i class="bi bi-arrow-right"></i></a>
+        </div>
+    </section>
+</main>
+
+<!-- FOOTER (identical) -->
+<footer class="bg-dark text-white pt-5 pb-4">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-5">
+                <h4 class="fw-bold">Bright Future Tech Academy</h4>
+                <p class="text-white-50">Empowering the next generation of developers with real-world skills, mentorship, and innovation.</p>
+                <div class="d-flex gap-3 mt-3">
+                    <a href="#" class="text-white-50"><i class="bi bi-twitter-x fs-5"></i></a>
+                    <a href="#" class="text-white-50"><i class="bi bi-instagram fs-5"></i></a>
+                    <a href="#" class="text-white-50"><i class="bi bi-github fs-5"></i></a>
+                </div>
+            </div>
+            <div class="col-md-2">
+                <h5>Quick links</h5>
+                <ul class="list-unstyled">
+                    <li><a href="index.html" class="text-white-50 text-decoration-none">Home</a></li>
+                    <li><a href="about.html" class="text-white-50 text-decoration-none">About</a></li>
+                    <li><a href="courses.html" class="text-white-50 text-decoration-none">Courses</a></li>
+                    <li><a href="blog.html" class="text-white-50 text-decoration-none">Blog</a></li>
+                </ul>
+            </div>
+            <div class="col-md-3">
+                <h5>Resources</h5>
+                <ul class="list-unstyled">
+                    <li><a href="#" class="text-white-50 text-decoration-none">Student Hub</a></li>
+                    <li><a href="#" class="text-white-50 text-decoration-none">Scholarships</a></li>
+                    <li><a href="#" class="text-white-50 text-decoration-none">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="col-md-2">
+                <h5>Legal</h5>
+                <ul class="list-unstyled">
+                    <li><a href="#" class="text-white-50 text-decoration-none">Privacy</a></li>
+                    <li><a href="#" class="text-white-50 text-decoration-none">Terms</a></li>
+                </ul>
+            </div>
+        </div>
+        <hr class="opacity-25">
+        <div class="text-center text-white-50 small">© 2026 Bright Future Tech Academy — Shaping tomorrow's innovators.</div>
+    </div>
+</footer>
+
+<!-- Bootstrap JS + shared script -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/script.js"></script>
+</body>
+</html>

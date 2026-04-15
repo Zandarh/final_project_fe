@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Bright Future Tech Academy | Modern Tech Education</title>
+    <!-- Bootstrap 5 CSS + Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Google Fonts (modern) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div id="preloader">
+    <div class="spinner-wrapper">
+        <div class="spinner-border text-primary" role="status">
+            <span class="visually-hidden">Loading...</span>
+        </div>
+        <p class="mt-3 fw-semibold">Shaping bright futures...</p>
+    </div>
+</div>
+
+<!-- ================= OFF CANVAS NAV (MOBILE) ================= -->
+<div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNav" aria-labelledby="offcanvasNavLabel">
+    <div class="offcanvas-header border-bottom">
+        <h5 class="offcanvas-title fw-bold" id="offcanvasNavLabel">Bright Future</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+            <li class="nav-item"><a class="nav-link fw-semibold" href="index.html" data-bs-dismiss="offcanvas">Home</a></li>
+            <li class="nav-item"><a class="nav-link fw-semibold" href="about.html" data-bs-dismiss="offcanvas">About</a></li>
+            <li class="nav-item"><a class="nav-link fw-semibold" href="blog.html" data-bs-dismiss="offcanvas">Blog</a></li>
+            <li class="nav-item"><a class="nav-link fw-semibold" href="courses.html" data-bs-dismiss="offcanvas">Courses</a></li>
+            <li class="nav-item"><a class="nav-link fw-semibold" href="contact.html" data-bs-dismiss="offcanvas">Contact</a></li>
+        </ul>
+        <div class="mt-4 pt-2">
+            <div class="d-flex gap-3">
+                <a href="#" class="text-dark"><i class="bi bi-facebook fs-5"></i></a>
+                <a href="#" class="text-dark"><i class="bi bi-twitter-x fs-5"></i></a>
+                <a href="#" class="text-dark"><i class="bi bi-instagram fs-5"></i></a>
+                <a href="#" class="text-dark"><i class="bi bi-linkedin fs-5"></i></a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ================= MAIN NAVBAR (DESKTOP INLINE + MOBILE TOGGLE) ================= -->
+<nav class="navbar navbar-expand-lg fixed-top py-3 shadow-sm">
+    <div class="container">
+        <a class="navbar-brand fw-bold fs-4" href="#home">Bright Future Tech</a>
+        <!-- Desktop nav links (visible on large screens) -->
+        <div class="collapse navbar-collapse" id="navbarMain">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-3">
+                <li class="nav-item"><a class="nav-link fw-semibold" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link fw-semibold" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link fw-semibold" href="blog.html">Blog</a></li>
+                <li class="nav-item"><a class="nav-link fw-semibold" href="courses.html">Courses</a></li>
+                <li class="nav-item"><a class="nav-link fw-semibold" href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <!-- Offcanvas toggle button (mobile only) -->
+        <button class="btn d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNav" aria-controls="offcanvasNav">
+            <i class="bi bi-list fs-1"></i>
+        </button>
+    </div>
+</nav>
+
+<main>
+    <!-- HERO SECTION -->
+    <section id="home" class="hero-section d-flex align-items-center">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-7 wow fadeInUp" data-wow-delay="0.2s">
+                    <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 rounded-pill mb-3">🚀 Next‑gen learning</span>
+                    <h1 class="display-3 fw-bold mb-3">Shape Your <span class="gradient-text">Digital Future</span></h1>
+                    <p class="lead text-secondary mb-4">Master in-demand tech skills with hands-on projects, mentorship, and a community that cares. Start your journey from zero to hero.</p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="courses.html" class="btn btn-primary btn-lg px-4">Explore Courses <i class="bi bi-arrow-right ms-1"></i></a>
+                        <a href="contact.html" class="btn btn-outline-primary btn-lg px-4">Enroll Today</a>
+                    </div>
+                    <div class="mt-4 d-flex gap-4">
+                        <div><i class="bi bi-person-check fs-4 me-2 text-primary"></i> <span class="fw-semibold">2k+</span> graduates</div>
+                        <div><i class="bi bi-clock-history fs-4 me-2 text-primary"></i> <span class="fw-semibold">live + self-paced</span></div>
+                    </div>
+                </div>
+                <div class="col-lg-5 text-center">
+                    <img src="assets/img/hero.png" alt="Hero illustration" class="img-fluid rounded-4 shadow-lg" loading="eager">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="py-5 bg-light">
+        <div class="container">
+            <div class="row g-5 align-items-center">
+                <div class="col-md-6 order-md-1 order-2">
+                    <img src="assets/img/ab_sec.jpg" alt="About Academy" class="img-fluid rounded-4 shadow" loading="lazy">
+                </div>
+                <div class="col-md-6 order-md-2 order-1">
+                    <span class="badge bg-secondary bg-opacity-10 text-secondary mb-2">Who we are</span>
+                    <h2 class="display-5 fw-bold">Beyond <span class="gradient-text">traditional coding</span> bootcamps</h2>
+                    <p class="mt-3 fs-5 text-muted">Bright Future Tech Academy was founded to bridge the gap between theory and real-world development. Our project-based curriculum, industry mentors, and career support turn passion into profession.</p>
+                    <div class="row mt-4 g-3">
+                        <div class="col-6"><i class="bi bi-check-circle-fill text-primary me-2"></i> 100% hands-on projects</div>
+                        <div class="col-6"><i class="bi bi-check-circle-fill text-primary me-2"></i> Mentorship & career guidance</div>
+                        <div class="col-6"><i class="bi bi-check-circle-fill text-primary me-2"></i> Flexible learning paths</div>
+                        <div class="col-6"><i class="bi bi-check-circle-fill text-primary me-2"></i> Global student community</div>
+                    </div>
+                    <a href="contact.html" class="btn btn-primary mt-4 px-4">Join the movement →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COURSES SECTION -->
+    <section id="courses" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="badge bg-info bg-opacity-10 text-info px-3 py-2 rounded-pill">curriculum</span>
+                <h2 class="display-5 fw-bold mt-2">Popular <span class="gradient-text">Courses</span></h2>
+                <p class="fs-5 text-muted w-75 mx-auto">From beginner to advanced — build real projects and standout portfolio.</p>
+            </div>
+            <div class="row g-4">
+                <!-- Course 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card course-card h-100 border-0 shadow-sm">
+                        <img src="assets/img/html.jpg" class="card-img-top" alt="HTML & CSS course" loading="lazy">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge bg-primary">beginner</span>
+                                <span><i class="bi bi-clock"></i> 6 weeks</span>
+                            </div>
+                            <h5 class="card-title fw-bold">Web Foundation: HTML & CSS</h5>
+                            <p class="card-text text-muted">Master semantic HTML5, modern CSS flex/grid, and responsive design. Build 3 real websites.</p>
+                            <a href="#" class="btn btn-outline-primary w-100 mt-2">View details →</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Course 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card course-card h-100 border-0 shadow-sm">
+                        <img src="assets/img/javascript.png" class="card-img-top" alt="JavaScript Course" loading="lazy">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge bg-warning text-dark">intermediate</span>
+                                <span><i class="bi bi-clock"></i> 8 weeks</span>
+                            </div>
+                            <h5 class="card-title fw-bold">JavaScript Mastery</h5>
+                            <p class="card-text text-muted">ES6+, DOM manipulation, async JS, APIs. Build interactive apps and dynamic dashboards.</p>
+                            <a href="#" class="btn btn-outline-primary w-100 mt-2">View details →</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Course 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card course-card h-100 border-0 shadow-sm">
+                        <img src="assets/img/React_Frontend.jpg" class="card-img-top" alt="React Course" loading="lazy">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-center mb-2">
+                                <span class="badge bg-danger">advanced</span>
+                                <span><i class="bi bi-clock"></i> 10 weeks</span>
+                            </div>
+                            <h5 class="card-title fw-bold">React & Frontend Ecosystem</h5>
+                            <p class="card-text text-muted">Components, hooks, state management, Next.js basics. Create a full-stack ready portfolio.</p>
+                            <a href="#" class="btn btn-outline-primary w-100 mt-2">View details →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center mt-5">
+                <a href="#" class="btn btn-lg btn-primary px-5">View all courses <i class="bi bi-arrow-right-circle"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- BLOG SECTION (Modern cards) -->
+    <section id="blog" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="badge bg-dark bg-opacity-10 text-dark rounded-pill px-3 py-2">latest insights</span>
+                <h2 class="display-5 fw-bold mt-2">From our <span class="gradient-text">Tech Blog</span></h2>
+                <p class="fs-5 text-muted">Stay updated with industry trends, tutorials, and student success stories.</p>
+            </div>
+            <div class="row g-4">
+                <!-- Blog 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card blog-card h-100 border-0 shadow-sm">
+                        <img src="assets/img/Ai_blog_post.jpg" class="card-img-top" alt="AI trends blog" loading="lazy">
+                        <div class="card-body">
+                            <div class="d-flex text-muted small mb-2"><i class="bi bi-calendar3 me-1"></i> April 5, 2026 &nbsp;|&nbsp; <i class="bi bi-chat-dots"></i> 12 min read</div>
+                            <h5 class="card-title fw-bold">How AI is Reshaping Web Development</h5>
+                            <p class="card-text text-muted">Discover the impact of AI tools on frontend workflows and how devs can leverage them.</p>
+                            <a href="#" class="stretched-link text-primary fw-semibold text-decoration-none">Read more →</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Blog 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card blog-card h-100 border-0 shadow-sm">
+                        <img src="assets/img/portfolio_post.png" class="card-img-top" alt="portfolio tips" loading="lazy">
+                        <div class="card-body">
+                            <div class="d-flex text-muted small mb-2"><i class="bi bi-calendar3 me-1"></i> March 28, 2026 &nbsp;|&nbsp; <i class="bi bi-chat-dots"></i> 8 min read</div>
+                            <h5 class="card-title fw-bold">5 Portfolio Projects That Landed Jobs</h5>
+                            <p class="card-text text-muted">Real examples from our alumni: from weather apps to e‑commerce frontends that shine.</p>
+                            <a href="#" class="stretched-link text-primary fw-semibold text-decoration-none">Read more →</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Blog 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="card blog-card h-100 border-0 shadow-sm">
+                        <img src="assets/img/git_post.png" class="card-img-top" alt="Git collaboration" loading="lazy">
+                        <div class="card-body">
+                            <div class="d-flex text-muted small mb-2"><i class="bi bi-calendar3 me-1"></i> March 15, 2026 &nbsp;|&nbsp; <i class="bi bi-chat-dots"></i> 10 min read</div>
+                            <h5 class="card-title fw-bold">Git Workflow for Junior Devs</h5>
+                            <p class="card-text text-muted">Master collaboration, pull requests, and open-source contributions with confidence.</p>
+                            <a href="#" class="stretched-link text-primary fw-semibold text-decoration-none">Read more →</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEWSLETTER SECTION (modern glass card) -->
+    <section class="py-5 newsletter-section">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card bg-gradient-primary text-white border-0 shadow-lg">
+                        <div class="card-body p-5 text-center">
+                            <i class="bi bi-envelope-paper fs-1"></i>
+                            <h3 class="fw-bold mt-2">Join the Newsletter</h3>
+                            <p class="opacity-90">Get weekly tech tips, free resources, and course updates — no spam, only value.</p>
+                            <form id="newsletterForm" class="row g-2 justify-content-center mt-3">
+                                <div class="col-md-8 col-sm-12">
+                                    <input type="email" class="form-control form-control-lg" id="newsletterEmail" placeholder="Your best email" required>
+                                </div>
+                                <div class="col-md-3 col-sm-12">
+                                    <button type="submit" class="btn btn-light btn-lg text-primary fw-bold w-100">Subscribe <i class="bi bi-send"></i></button>
+                                </div>
+                            </form>
+                            <p class="small mt-3 mb-0 opacity-75">We respect your privacy. Unsubscribe anytime.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION (real link) -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-md-5">
+                    <span class="badge bg-primary bg-opacity-10 text-primary rounded-pill px-3 py-2">Get in touch</span>
+                    <h2 class="display-5 fw-bold mt-2">Let’s talk <span class="gradient-text">technology</span></h2>
+                    <p class="text-muted fs-5">Have questions about courses, career paths, or partnership? Our team will respond within 24h.</p>
+                    <div class="mt-4">
+                        <p><i class="bi bi-geo-alt-fill text-primary me-2"></i> 123 Port Harcourt, Nigeria</p>
+                        <p><i class="bi bi-envelope-fill text-primary me-2"></i> hello@brightfuturetech.com</p>
+                        <p><i class="bi bi-telephone-fill text-primary me-2"></i> +234 (814) 233-9580</p>
+                    </div>
+                </div>
+                <div class="col-md-7">
+                    <div class="card border-0 shadow-sm p-4">
+                        <form id="contactForm">
+                            <div class="row g-3">
+                                <div class="col-12 col-sm-6">
+                                    <label class="form-label fw-semibold">Full name</label>
+                                    <input type="text" class="form-control" placeholder="John Carter">
+                                </div>
+                                <div class="col-12 col-sm-6">
+                                    <label class="form-label fw-semibold">Email address</label>
+                                    <input type="email" class="form-control" placeholder="hello@example.com">
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label fw-semibold">Message</label>
+                                    <textarea rows="4" class="form-control" placeholder="Tell us about your goals..."></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-primary px-5 py-2">Send Message <i class="bi bi-arrow-right"></i></button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-white pt-5 pb-4">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-5">
+                <h4 class="fw-bold">Bright Future Tech Academy</h4>
+                <p class="text-white-50">Empowering the next generation of developers with real-world skills, mentorship, and innovation.</p>
+                <div class="d-flex gap-3 mt-3">
+                    <a href="#" class="text-white-50"><i class="bi bi-twitter-x fs-5"></i></a>
+                    <a href="#" class="text-white-50"><i class="bi bi-instagram fs-5"></i></a>
+                    <a href="#" class="text-white-50"><i class="bi bi-github fs-5"></i></a>
+                </div>
+            </div>
+            <div class="col-md-2">
+                <h5>Quick links</h5>
+                <ul class="list-unstyled">
+                    <li><a href="#home" class="text-white-50 text-decoration-none">Home</a></li>
+                    <li><a href="#about" class="text-white-50 text-decoration-none">About</a></li>
+                    <li><a href="#courses" class="text-white-50 text-decoration-none">Courses</a></li>
+                    <li><a href="#blog" class="text-white-50 text-decoration-none">Blog</a></li>
+                </ul>
+            </div>
+            <div class="col-md-3">
+                <h5>Resources</h5>
+                <ul class="list-unstyled">
+                    <li><a href="#" class="text-white-50 text-decoration-none">Student Hub</a></li>
+                    <li><a href="#" class="text-white-50 text-decoration-none">Scholarships</a></li>
+                    <li><a href="#" class="text-white-50 text-decoration-none">FAQ</a></li>
+                    <li><a href="#" class="text-white-50 text-decoration-none">Career support</a></li>
+                </ul>
+            </div>
+            <div class="col-md-2">
+                <h5>Legal</h5>
+                <ul class="list-unstyled">
+                    <li><a href="#" class="text-white-50 text-decoration-none">Privacy</a></li>
+                    <li><a href="#" class="text-white-50 text-decoration-none">Terms</a></li>
+                </ul>
+            </div>
+        </div>
+        <hr class="opacity-25">
+        <div class="text-center text-white-50 small">© 2026 Bright Future Tech Academy — Shaping tomorrow's innovators.</div>
+    </div>
+</footer>
+
+<!-- Bootstrap JS + Popper -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<!-- Custom JavaScript (preloader + lazy load, newsletter alert) -->
+<script src="assets/js/script.js"></script>
+</body>
+</html>

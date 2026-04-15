@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Contact Us | Bright Future Tech Academy</title>
+    <!-- Bootstrap 5 CSS + Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Shared CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<!-- PRELOADER -->
+<div id="preloader">
+    <div class="spinner-wrapper">
+        <div class="spinner-border text-primary" role="status">
+            <span class="visually-hidden">Loading...</span>
+        </div>
+        <p class="mt-3 fw-semibold">Getting ready...</p>
+    </div>
+</div>
+
+<!-- OFF CANVAS NAV (MOBILE) -->
+<div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNav" aria-labelledby="offcanvasNavLabel">
+    <div class="offcanvas-header border-bottom">
+        <h5 class="offcanvas-title fw-bold" id="offcanvasNavLabel">Bright Future</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+        <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+            <li class="nav-item"><a class="nav-link fw-semibold" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link fw-semibold" href="about.html">About</a></li>
+            <li class="nav-item"><a class="nav-link fw-semibold" href="blog.html">Blog</a></li>
+            <li class="nav-item"><a class="nav-link fw-semibold" href="courses.html">Courses</a></li>
+            <li class="nav-item"><a class="nav-link fw-semibold active" href="contact.html">Contact</a></li>
+        </ul>
+        <div class="mt-4 pt-2">
+            <div class="d-flex gap-3">
+                <a href="#" class="text-dark"><i class="bi bi-facebook fs-5"></i></a>
+                <a href="#" class="text-dark"><i class="bi bi-twitter-x fs-5"></i></a>
+                <a href="#" class="text-dark"><i class="bi bi-instagram fs-5"></i></a>
+                <a href="#" class="text-dark"><i class="bi bi-linkedin fs-5"></i></a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- MAIN NAVBAR -->
+<nav class="navbar navbar-expand-lg fixed-top py-3 shadow-sm">
+    <div class="container">
+        <a class="navbar-brand fw-bold fs-4" href="index.html">Bright Future Tech</a>
+        <div class="collapse navbar-collapse" id="navbarMain">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-3">
+                <li class="nav-item"><a class="nav-link fw-semibold" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link fw-semibold" href="about.html">About</a></li>
+                <li class="nav-item"><a class="nav-link fw-semibold" href="blog.html">Blog</a></li>
+                <li class="nav-item"><a class="nav-link fw-semibold" href="courses.html">Courses</a></li>
+                <li class="nav-item"><a class="nav-link fw-semibold active" href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <button class="btn d-lg-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNav">
+            <i class="bi bi-list fs-1"></i>
+        </button>
+    </div>
+</nav>
+
+<main>
+    <!-- HERO SECTION (contact) -->
+    <section class="hero-section d-flex align-items-center" style="min-height: 50vh;">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-lg-8 mx-auto">
+                    <span class="badge bg-primary bg-opacity-10 text-primary px-3 py-2 rounded-pill mb-3">get in touch</span>
+                    <h1 class="display-3 fw-bold">Let's <span class="gradient-text">Connect</span></h1>
+                    <p class="lead text-secondary mt-3">Have questions? We’re here to help. Reach out and we’ll respond within 24 hours.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT FORM + INFO (two columns) -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-5">
+                <!-- Contact Info Column -->
+                <div class="col-lg-5">
+                    <div class="card border-0 shadow-sm h-100 p-4">
+                        <h3 class="fw-bold mb-4"><i class="bi bi-chat-dots text-primary me-2"></i>Contact Information</h3>
+                        <div class="mb-4">
+                            <p class="mb-2"><i class="bi bi-geo-alt-fill text-primary me-2"></i> <strong>Address</strong></p>
+                            <p class="text-muted">123 Innovation Drive, Tech Valley, Silicon Valley, CA 94025</p>
+                        </div>
+                        <div class="mb-4">
+                            <p class="mb-2"><i class="bi bi-envelope-fill text-primary me-2"></i> <strong>Email</strong></p>
+                            <p class="text-muted">hello@brightfuturetech.com</p>
+                        </div>
+                        <div class="mb-4">
+                            <p class="mb-2"><i class="bi bi-telephone-fill text-primary me-2"></i> <strong>Phone</strong></p>
+                            <p class="text-muted">+1 (800) 234-5678</p>
+                        </div>
+                        <div>
+                            <p class="mb-2"><i class="bi bi-clock-fill text-primary me-2"></i> <strong>Office Hours</strong></p>
+                            <p class="text-muted">Monday – Friday: 9:00 AM – 6:00 PM (PST)<br>Saturday: 10:00 AM – 2:00 PM</p>
+                        </div>
+                        <div class="mt-3">
+                            <p class="fw-semibold">Follow us</p>
+                            <div class="d-flex gap-3">
+                                <a href="#" class="text-primary"><i class="bi bi-facebook fs-4"></i></a>
+                                <a href="#" class="text-primary"><i class="bi bi-twitter-x fs-4"></i></a>
+                                <a href="#" class="text-primary"><i class="bi bi-instagram fs-4"></i></a>
+                                <a href="#" class="text-primary"><i class="bi bi-linkedin fs-4"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form Column -->
+                <div class="col-lg-7">
+                    <div class="card border-0 shadow-sm p-4">
+                        <h3 class="fw-bold mb-4">Send us a message</h3>
+                        <form id="contactForm" action="#" method="POST">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="fullName" class="form-label fw-semibold">Full name *</label>
+                                    <input type="text" class="form-control" id="fullName" placeholder="John Doe" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="emailAddress" class="form-label fw-semibold">Email address *</label>
+                                    <input type="email" class="form-control" id="emailAddress" placeholder="hello@example.com" required>
+                                </div>
+                                <div class="col-12">
+                                    <label for="phoneNumber" class="form-label fw-semibold">Phone number (optional)</label>
+                                    <input type="tel" class="form-control" id="phoneNumber" placeholder="+1 234 567 890">
+                                </div>
+                                <div class="col-12">
+                                    <label for="subject" class="form-label fw-semibold">Subject *</label>
+                                    <select class="form-select" id="subject" required>
+                                        <option value="" disabled selected>-- Select a topic --</option>
+                                        <option>Course inquiry</option>
+                                        <option>Admissions & enrollment</option>
+                                        <option>Partnership opportunities</option>
+                                        <option>Technical support</option>
+                                        <option>Other</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label for="message" class="form-label fw-semibold">Message *</label>
+                                    <textarea class="form-control" id="message" rows="5" placeholder="Tell us how we can help..." required></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button type="submit" class="btn btn-primary btn-lg px-5">Send Message <i class="bi bi-send ms-1"></i></button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAP SECTION (Google Maps iframe placeholder) -->
+    <section class="py-4 bg-light">
+        <div class="container">
+            <h3 class="fw-bold text-center mb-4">Find us here</h3>
+            <div class="row justify-content-center">
+                <div class="col-12">
+                    <div class="ratio ratio-16x9 shadow rounded overflow-hidden">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3172.332530216846!2d-122.08524968469458!3d37.42206597982586!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808fba02425dad8f%3A0x6c296c66619367e0!2sGoogleplex!5e0!3m2!1sen!2sus!4v1641234567890!5m2!1sen!2sus" 
+                            width="600" 
+                            height="450" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ / ADDITIONAL HELP (optional but nice) -->
+    <section class="py-5">
+        <div class="container text-center">
+            <h2 class="display-6 fw-bold">Frequently Asked Questions</h2>
+            <p class="text-muted mb-4">Quick answers to common questions.</p>
+            <div class="row g-4 text-start">
+                <div class="col-md-6">
+                    <div class="card border-0 shadow-sm h-100 p-3">
+                        <h5><i class="bi bi-question-circle text-primary me-2"></i> How do I enroll?</h5>
+                        <p class="text-muted">Simply fill out the contact form or visit our courses page to register online.</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card border-0 shadow-sm h-100 p-3">
+                        <h5><i class="bi bi-clock-history text-primary me-2"></i> Are classes live or recorded?</h5>
+                        <p class="text-muted">We offer both live sessions and self‑paced options. Check each course for details.</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card border-0 shadow-sm h-100 p-3">
+                        <h5><i class="bi bi-credit-card text-primary me-2"></i> What payment methods do you accept?</h5>
+                        <p class="text-muted">Credit cards, PayPal, and installment plans are available.</p>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card border-0 shadow-sm h-100 p-3">
+                        <h5><i class="bi bi-award text-primary me-2"></i> Do you offer certificates?</h5>
+                        <p class="text-muted">Yes, all graduates receive a verified certificate and portfolio review.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- FOOTER (identical) -->
+<footer class="bg-dark text-white pt-5 pb-4">
+    <div class="container">
+        <div class="row g-4">
+            <div class="col-md-5">
+                <h4 class="fw-bold">Bright Future Tech Academy</h4>
+                <p class="text-white-50">Empowering the next generation of developers with real-world skills, mentorship, and innovation.</p>
+                <div class="d-flex gap-3 mt-3">
+                    <a href="#" class="text-white-50"><i class="bi bi-twitter-x fs-5"></i></a>
+                    <a href="#" class="text-white-50"><i class="bi bi-instagram fs-5"></i></a>
+                    <a href="#" class="text-white-50"><i class="bi bi-github fs-5"></i></a>
+                </div>
+            </div>
+            <div class="col-md-2">
+                <h5>Quick links</h5>
+                <ul class="list-unstyled">
+                    <li><a href="index.html" class="text-white-50 text-decoration-none">Home</a></li>
+                    <li><a href="about.html" class="text-white-50 text-decoration-none">About</a></li>
+                    <li><a href="courses.html" class="text-white-50 text-decoration-none">Courses</a></li>
+                    <li><a href="blog.html" class="text-white-50 text-decoration-none">Blog</a></li>
+                </ul>
+            </div>
+            <div class="col-md-3">
+                <h5>Resources</h5>
+                <ul class="list-unstyled">
+                    <li><a href="#" class="text-white-50 text-decoration-none">Student Hub</a></li>
+                    <li><a href="#" class="text-white-50 text-decoration-none">Scholarships</a></li>
+                    <li><a href="#" class="text-white-50 text-decoration-none">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="col-md-2">
+                <h5>Legal</h5>
+                <ul class="list-unstyled">
+                    <li><a href="#" class="text-white-50 text-decoration-none">Privacy</a></li>
+                    <li><a href="#" class="text-white-50 text-decoration-none">Terms</a></li>
+                </ul>
+            </div>
+        </div>
+        <hr class="opacity-25">
+        <div class="text-center text-white-50 small">© 2026 Bright Future Tech Academy — Shaping tomorrow's innovators.</div>
+    </div>
+</footer>
+
+<!-- Bootstrap JS + shared script -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/script.js"></script>
+</body>
+</html>
